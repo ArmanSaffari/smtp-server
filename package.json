@@ -1,0 +1,29 @@
+{
+  "name": "smtp-relay-server",
+  "version": "1.0.0",
+  "description": "SMTP relay server with multiple client accounts forwarding to Elastic Email",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "npm install --production",
+    "prebuild": "echo Building for production...",
+    "postbuild": "echo Build complete. Ready for deployment."
+  },
+  "keywords": [
+    "smtp",
+    "relay",
+    "email",
+    "elastic-email"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "smtp-server": "^3.12.0",
+    "winston": "^3.11.0",
+    "nodemailer": "^6.9.7",
+    "mailparser": "^3.6.5",
+    "dotenv": "^16.3.1"
+  }
+}
+
