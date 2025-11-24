@@ -1,7 +1,7 @@
 # Dependencies
-# node_modules/ - Removed for deployment (dependencies are committed)
-# package-lock.json - Removed for deployment
-# yarn.lock - Removed for deployment
+node_modules/
+package-lock.json
+yarn.lock
 
 # Logs
 logs/
